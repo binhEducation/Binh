@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Video Script AI",
+  "description": "Một ứng dụng thông minh giúp phân tích video và trích xuất kịch bản chi tiết theo từng phân cảnh sử dụng Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
